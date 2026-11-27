@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SpendWise - Budget Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">S</div>
+                <h2>SpendWise</h2>
+            </div>
+
+            <p class="menu-label">MAIN MENU</p>
+
+            <nav class="navigation">
+
+                <a href="#dashboard" class="nav-link active">
+                    <span>▦</span> Dashboard
+                </a>
+
+                <a href="#transactions" class="nav-link">
+                    <span>↔</span> Transactions
+                </a>
+
+                <a href="#budgets" class="nav-link">
+                    <span>▤</span> Budgets
+                </a>
+
+                <a href="#savings" class="nav-link">
+                    <span>◈</span> Savings
+                </a>
+
+                <a href="#reports" class="nav-link">
+                    <span>▥</span> Reports
+                </a>
+
+                <a href="#settings" class="nav-link">
+                    <span>⚙</span> Settings
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="help-card">
+                    <h3>Need Help?</h3>
+                    <p>Manage your money smarter with SpendWise.</p>
+                    <a href="#help">Learn More</a>
+                </div>
+
+                <div class="profile">
+                    <div class="avatar">A</div>
+                    <div>
+                        <h4>Abdikani</h4>
+                        <p>Personal Account</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content" id="dashboard">
+
+            <!-- HEADER -->
+
+            <header class="top-header">
+
+                <div class="welcome">
+                    <h1>Financial Dashboard</h1>
+                    <p>Welcome back! Here's your financial overview.</p>
+                </div>
+
+                <div class="header-actions">
+                    <span class="date">November 2026</span>
+                    <div class="notification">♧</div>
+                    <div class="header-avatar">A</div>
+                </div>
+
+            </header>
+
+
+            <!-- OVERVIEW -->
+
+            <section class="overview-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Overview</h2>
+                        <p>Your financial summary</p>
+                    </div>
+                </div>
+
+                <div class="overview-cards">
+
+                    <article class="overview-card">
+                        <div class="card-top">
+                            <span>Total Balance</span>
+                            <span class="card-icon">💰</span>
+                        </div>
+
+                        <h2 id="balance-display">KES 0</h2>
+
+                        <p class="positive">Remaining Budget</p>
+                    </article>
+
+
+                    <article class="overview-card">
+                        <div class="card-top">
+                            <span>Total Budget</span>
+                            <span class="card-icon">📈</span>
+                        </div>
+
+                        <h2 id="budget-display">KES 0</h2>
+
+                        <p class="positive">Monthly Budget</p>
+                    </article>
+
+
+                    <article class="overview-card">
+                        <div class="card-top">
+                            <span>Total Expenses</span>
+                            <span class="card-icon">💳</span>
+                        </div>
+
+                        <h2 id="expense-display">KES 0</h2>
+
+                        <p class="negative">Total Spending</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- EXPENSE CATEGORIES -->
+
+            <section class="categories-section" id="budgets">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Expense Categories</h2>
+                        <p>Track where your money goes</p>
+                    </div>
+                </div>
+
+                <div class="category-grid">
+
+                    <article class="category-card food" tabindex="0">
+                        <div class="category-top">
+                            <div class="category-icon">🍔</div>
+                            <span class="status">Active</span>
+                        </div>
+                        <h3>Food</h3>
+                        <p class="category-description">Groceries and meals</p>
+                    </article>
+
+                    <article class="category-card transport" tabindex="0">
+                        <div class="category-top">
+                            <div class="category-icon">🚗</div>
+                            <span class="status">Active</span>
+                        </div>
+                        <h3>Transport</h3>
+                        <p class="category-description">Travel and commuting</p>
+                    </article>
+
+                    <article class="category-card rent" tabindex="0">
+                        <div class="category-top">
+                            <div class="category-icon">🏠</div>
+                            <span class="status">Active</span>
+                        </div>
+                        <h3>Rent</h3>
+                        <p class="category-description">House and accommodation</p>
+                    </article>
+
+                    <article class="category-card entertainment" tabindex="0">
+                        <div class="category-top">
+                            <div class="category-icon">🎮</div>
+                            <span class="status">Active</span>
+                        </div>
+                        <h3>Entertainment</h3>
+                        <p class="category-description">Movies and activities</p>
+                    </article>
+
+                    <article class="category-card savings" tabindex="0" id="savings">
+                        <div class="category-top">
+                            <div class="category-icon">🏦</div>
+                            <span class="status">Active</span>
+                        </div>
+                        <h3>Savings</h3>
+                        <p class="category-description">Future financial goals</p>
+                    </article>
+
+                    <article class="category-card utilities" tabindex="0">
+                        <div class="category-top">
+                            <div class="category-icon">💡</div>
+                            <span class="status">Active</span>
+                        </div>
+                        <h3>Utilities</h3>
+                        <p class="category-description">Electricity and internet</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- TRANSACTIONS -->
+
+            <section class="transactions-section" id="transactions">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Recent Transactions</h2>
+                        <p>Your latest financial activities</p>
+                    </div>
+                </div>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Description</th>
+                                <th>Category</th>
+                                <th>Amount</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="transaction-list">
+
+                            <tr>
+                                <td>Sample Groceries</td>
+                                <td>Food</td>
+                                <td>KES 3,500</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- JAVASCRIPT INPUT BUTTON -->
+
+            <section class="transactions-section">
+
+                <h2>Budget Calculator</h2>
+
+                <p>Enter your budget and expenses to calculate your remaining balance.</p>
+
+                <button type="button" id="start-calculation">
+                    Start Budget Calculation
+                </button>
+
+            </section>
+
+
+            <!-- FOOTER -->
+
+            <footer class="footer">
+                <p>© 2026 SpendWise. All Rights Reserved.</p>
+                <p>Smart Budget Tracking Made Simple.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
