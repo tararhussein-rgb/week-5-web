@@ -1,0 +1,26 @@
+
+/* WEEK 6 - BUDGET CALCULATOR */
+
+#start-calculation {
+    background-color: var(--brand);
+    color: white;
+    padding: 14px 22px;
+    border: none;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 200ms ease;
+}
+
+#start-calculation:hover {
+    background-color: var(--brand-dark);
+    transform: translateY(-2px);
+}
+
+#start-calculation:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
